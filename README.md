@@ -8,7 +8,7 @@ Things I'm working on:
 - [map-svg-label-placer](https://github.com/MuneAkira6/map-svg-label-placer): moves the place names on an SVG map so they don't cover lines or each other, a TypeScript port of the script I use for my Wikipedia maps. Its [page](https://muneakira6.github.io/map-svg-label-placer/) marks the names on a Wikimedia Commons map that have a line through them and moves them off, with example maps to try
 - [measured-lut](https://github.com/MuneAkira6/measured-lut): fits a 3D LUT from photo pairs of the same scene, in the browser
 
-Merged: [translators_CN#1006](https://github.com/l0o0/translators_CN/pull/1006), which removed PDF links to a retired domain from the NCPSSD translator (translators_CN is a set of Zotero translators for Chinese sites).
+Merged: a fix to [translators_CN](https://github.com/l0o0/translators_CN/pull/1006), the Zotero translators for Chinese sites, so that saving an article from NCPSSD no longer ends in a failed PDF download.
 
 I also edit Chinese Wikipedia, mostly local history and maps. [Blog](https://muneakira6.github.io/)
 
